@@ -1,0 +1,31 @@
+.fast__acess {
+  background-color: var(--cor-principal);
+  padding: 1em;
+}
+
+.fast__acess .fast__itens {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fast__acess .fast__itens .iten {
+  display: flex;
+  flex-direction: column;
+  margin: 1em;
+  text-align: center;
+  text-decoration: none;
+  font-family: var(--font-principal);
+  font-weight: 600;
+  font-size: 1.5em;
+  color: var(--branco);
+  background-color: var(--cor-fast-accessing);
+  padding: 2em 1em;
+  border-radius: 3px;
+}
+
+.fast__acess .fast__itens .iten .iten__text {
+  margin-top: 0.5em;
+  font-size: 0.5em;
+  color: var(--cinza-second);
+}
