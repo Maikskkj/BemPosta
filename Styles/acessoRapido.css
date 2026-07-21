@@ -1,31 +1,63 @@
 .fast__acess {
   background-color: var(--cor-principal);
-  padding: 1em;
-}
-
-.fast__acess .fast__itens {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.fast__acess .fast__itens .iten {
   display: flex;
   flex-direction: column;
-  margin: 1em;
-  text-align: center;
-  text-decoration: none;
-  font-family: var(--font-principal);
-  font-weight: 600;
-  font-size: 1.5em;
+  align-items: center;
+}
+/* TEXTO */
+.fast__acess .acess__info {
+  margin-right: 50%;
+}
+.fast__acess .acess__info .info {
+  padding: 0.5em 0;
   color: var(--branco);
-  background-color: var(--cor-fast-accessing);
-  padding: 2em 1em;
-  border-radius: 3px;
+  font-weight: 700;
+  font-size: 0.9em;
+  margin-left: 0.5em;
 }
 
-.fast__acess .fast__itens .iten .iten__text {
-  margin-top: 0.5em;
-  font-size: 0.5em;
+.fast__acess .option__container {
+  display: flex;
+}
+.fast__acess .option__container .option {
+  background-color: var(--cor-fast-accessing);
+  margin: 0.5em;
+  border-radius: 4px;
+  transition: transform 0.3s;
+}
+
+.fast__acess .option__container .option:hover {
+  transform: translateY(-5px);
+}
+
+.fast__acess .option__container .option .option__link {
+  text-decoration: none;
+  color: var(--branco);
+}
+
+.fast__acess .option__container .option .option__link .option__infos {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 2em;
+}
+
+.fast__acess
+  .option__container
+  .option
+  .option__link
+  .option__infos
+  .info__text {
+  margin: 0.5em;
+  font-weight: 700;
+}
+.fast__acess
+  .option__container
+  .option
+  .option__link
+  .option__infos
+  .info__subtext {
   color: var(--cinza-second);
+  font-weight: 600;
+  font-size: 0.8em;
 }

@@ -39,10 +39,37 @@
   background-color: var(--cinza);
   font-size: 0.8em;
   font-weight: 700;
+  border: 1px solid transparent;
+  transition:
+    border-color 0.3s,
+    transform 0.3s;
+}
+
+.cabecalho .cabecalho__div .cabecalho__nav .cabecalho__link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+
+  width: 30px;
+  height: 3px;
+
+  background: var(--cor-degrade);
+  border-radius: 2px;
+
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+
+  transition: transform 0.3s ease;
 }
 
 .cabecalho .cabecalho__div .cabecalho__nav .cabecalho__link:hover {
-  border: 1px, solid, var(--grafite);
+  border-color: var(--grafite);
+  transform: translateY(-3px);
+}
+
+.cabecalho .cabecalho__div .cabecalho__nav .cabecalho__link:hover::after {
+  transform: translateX(-50%) scaleX(1);
 }
 
 .cabecalho .cabecalho__div .cabecalho__search {
@@ -87,12 +114,12 @@ select::selection {
   font-family: var(--font-principal);
   font-weight: 700;
   cursor: pointer;
+  transition: transform 0.3s;
 }
 
 .cabecalho .cabecalho__div .cabecalho__search .button__services:hover {
   background-color: var(--cinza);
   border: 1px solid var(--cor-principal);
-  font-size: 0.9em;
   color: var(--cor-principal);
-  transition: 0.4s;
+  transform: translateY(-4px);
 }

@@ -14,6 +14,11 @@
   --amarelo: #dbd400;
   --cor-principal: #faa83e;
   --cor-fast-accessing: #e78617;
+  --cor-degrade: linear-gradient(
+    90deg,
+    rgba(250, 168, 62, 1) 0%,
+    rgba(255, 115, 0, 1) 55%
+  );
 
   /* FONTES*/
   --font-principal: "Open Sans";
